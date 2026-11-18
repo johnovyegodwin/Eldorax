@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Eldorax Plus</string>
+    <string name="tagline">See. Sign. Connect.</string>
+    <string name="cd_app_logo">Eldorax Plus logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_speak_aloud">Speak sentence aloud</string>
+    <string name="cd_swap_direction">Swap translation direction</string>
+    <string name="cd_live_bridge">Open live translation bridge</string>
+    <string name="cd_expand_stage">Toggle stage fullscreen</string>
+    <string name="cd_history">Session history</string>
+    <string name="cd_sound_toggle">Toggle quiz sound effects</string>
+    <string name="error_network_generic">Unable to reach Eldorax servers. Check your connection and try again.</string>
+    <string name="error_camera_permission">Camera permission is needed to translate and practice signs.</string>
+    <string name="error_mic_permission">Microphone permission is needed to transcribe speech into sign language.</string>
+</resources>

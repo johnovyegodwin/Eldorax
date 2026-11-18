@@ -1,0 +1,6 @@
+{
+  "name": "Eldorax Plus",
+  "description": "AI-powered two-way sign language translation bridge, interactive sign learning suite, and timed sign quiz game connecting deaf individuals and hearing service providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
